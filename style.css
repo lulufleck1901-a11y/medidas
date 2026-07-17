@@ -1,0 +1,75 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    font-size:16px;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:90%;
+    margin:20px auto;
+    min-height:50vh;
+    background:white;
+    padding:20px;
+}
+
+.titulo{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.subtitulo{
+    font-size:1.6em;
+    margin-bottom:15px;
+}
+
+.paragrafo{
+    font-size:1.2rem;
+    max-width:60ch;
+    line-height:1.5lh;
+    margin-bottom:20px;
+}
+
+.caixainterna{
+    width:50vw;
+    padding:2em;
+    background-color:rgb(236,75,75);
+    color:white;
+    margin-bottom:20px;
+}
+
+.terceiracaixa{
+    width:15cm;
+    border:2mm solid black;
+    padding:15px;
+    background-color:rgb(236,75,206);
+    margin-bottom:20px;
+}
+
+.responsivo{
+    font-size:3vmin;
+    background:lightblue;
+    padding:2vmin;
+    margin-bottom:20px;
+}
+
+.calc-box{
+    width:calc(100% - 40px);
+    background:lightgreen;
+    padding:15px;
+    margin:20px;
+}
+
+.min-box{
+    width:min(90%, 800px);
+    background:orange;
+    padding:15px;
+}
